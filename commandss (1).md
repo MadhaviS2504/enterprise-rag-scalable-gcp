@@ -236,13 +236,13 @@ gcloud run deploy rag-api \
   --vpc-connector rag-vps \
   --set-env-vars "PROJECT_ID=enterprise-rag-gcp-515205" \
   --set-env-vars "LOCATION=us-central1" \
-  --set-env-vars "GCP_DOC_AI_PROCESSOR_ID=84a385275eef17f1" \
-  --set-env-vars "GCP_RAW_BUCKET=enterprise-rag-gcp-515205-raw" \
-  --set-env-vars "GCP_PROCESSED_BUCKET=enterprise-rag-gcp-515205-processed" \
-  --set-env-vars "QDRANT_API_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2Nlc3MiOiJtIiwic3ViamVjdCI6ImFwaS1rZXk6NWY0YzhiYmItYmQ2My00YmUyLWJhZGItOTAwOWVjOTAzYWNjIn0.FXPjfJ_yuiT9cMKHuA9I3ZZFRNykMRv9X8FDdMNidTI" \
-  --set-env-vars "QDRANT_CLUSTER_ENDPOINT=https://cbaf3d77-115a-44a7-bfef-31efbf2a1070.us-west-1-0.aws.cloud.qdrant.io" \
+  --set-env-vars "GCP_DOC_AI_PROCESSOR_ID=" \
+  --set-env-vars "GCP_RAW_BUCKET=" \
+  --set-env-vars "GCP_PROCESSED_BUCKET=" \
+  --set-env-vars "QDRANT_API_KEY=" \
+  --set-env-vars "QDRANT_CLUSTER_ENDPOINT=" \
   --set-env-vars "GROQ_API_KEY=[REDACTED_GROQ_API_KEY]" \
-  --set-env-vars "LOGFIRE_TOKEN=pylf_v2_us_fed21352-ae29-4d3c-b3ba-0dc24da6320b_3n3pm3rdhb815kjRxvpKHPF3Mq8mtNDTYh3JgVRpmgcb" \
+  --set-env-vars "LOGFIRE_TOKEN=" \
   --set-env-vars "LANGSMITH_TRACING=true" \
   --set-env-vars "LANGSMITH_PROJECT=entreprise_rag" \
   --set-env-vars "LANGSMITH_API_KEY=[REDACTED_LANGSMITH_TOKEN]" \
