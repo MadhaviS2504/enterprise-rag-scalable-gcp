@@ -136,7 +136,7 @@ PROJECT_ID="enterprise-rag-gcp-515205"
 LOCATION="us-central1"
 GCP_DOC_AI_LOCATION="us"
 GCP_DOC_AI_PROCESSOR_ID=""
-GCP_RAW_BUCKET="dmtxpress-rag-raw"
+GCP_RAW_BUCKET=""
 GCP_PROCESSED_BUCKET=""
 
 QDRANT_API_KEY=""
@@ -346,92 +346,4 @@ Once deployed, verify your enterprise-grade RAG:
 
 ---
 
----
-Example commands for troubleshooting:
- gcloud auth list
-     Credentialed Accounts
-ACTIVE  ACCOUNT
-*       madhavis.2504@gmail.com
-
-To set the active account, run:
-    $ gcloud config set account `ACCOUNT`
-
-(enterprise-rag) 
-madha@DESKTOP-1DIP5E9 MINGW64 /c/Madhavi/krishnaik FDE/BAPPY FDE Projects/enterprise-rag-with-guardrails-gateways-evals-main
-$ gcloud projects list --format="table(projectId,name,projectNumber,lifecycleState,parent)"
-PROJECT_ID                      NAME                    PROJECT_NUMBER  LIFECYCLE_STATE  PARENT
-enterprise-rag-gcp-515205       enterprise-rag-gcp      5548705938      ACTIVE           {'id': '917373436805', 'type': 'organization'}
-gen-lang-client-0412003294      Default Gemini Project  287207507009    ACTIVE
-project-6456e624-9d77-470b-bcb  My First Project        849355987875    ACTIVE           {'id': '917373436805', 'type': 'organization'}
-sturdy-chimera-404106           My First Project        604395866062    ACTIVE
-(enterprise-rag) 
-madha@DESKTOP-1DIP5E9 MINGW64 /c/Madhavi/krishnaik FDE/BAPPY FDE Projects/enterprise-rag-with-guardrails-gateways-evals-main
-$ gcloud organizations list
-DISPLAY_NAME                 ID  DIRECTORY_CUSTOMER_ID
-madhavis-2504-org  917373436805
-(enterprise-rag) 
-madha@DESKTOP-1DIP5E9 MINGW64 /c/Madhavi/krishnaik FDE/BAPPY FDE Projects/enterprise-rag-with-guardrails-gateways-evals-main
-$ gcloud config get-value project
-enterprise-rag-gcp-515205
-(enterprise-rag) 
-madha@DESKTOP-1DIP5E9 MINGW64 /c/Madhavi/krishnaik FDE/BAPPY FDE Projects/enterprise-rag-with-guardrails-gateways-evals-main
-$ gcloud services list --enabled --project=enterprise-rag-gcp-515205
-NAME                                    TITLE
-analyticshub.googleapis.com             Analytics Hub API
-apptopology.googleapis.com              App Topology API
-artifactregistry.googleapis.com         Artifact Registry API
-backupdr.googleapis.com                 Backup and DR Service API
-bigquery.googleapis.com                 BigQuery API
-bigqueryconnection.googleapis.com       BigQuery Connection API
-bigquerydatapolicy.googleapis.com       BigQuery Data Policy API
-bigquerydatatransfer.googleapis.com     BigQuery Data Transfer API
-bigquerymigration.googleapis.com        BigQuery Migration API
-bigqueryreservation.googleapis.com      BigQuery Reservation API
-bigquerystorage.googleapis.com          BigQuery Storage API
-cloudapis.googleapis.com                Google Cloud APIs
-cloudbuild.googleapis.com               Cloud Build API
-cloudsecuritycompliance.googleapis.com  Cloud Security Compliance API
-cloudtrace.googleapis.com               Cloud Trace API
-compute.googleapis.com                  Compute Engine API
-containeranalysis.googleapis.com        Container Analysis API
-containerregistry.googleapis.com        Container Registry API
-dataform.googleapis.com                 Dataform API
-dataplex.googleapis.com                 Cloud Dataplex API
-datastore.googleapis.com                Cloud Datastore API
-discoveryengine.googleapis.com          Discovery Engine API
-documentai.googleapis.com               Cloud Document AI API
-iam.googleapis.com                      Identity and Access Management (IAM) API
-iamcredentials.googleapis.com           IAM Service Account Credentials API
-logging.googleapis.com                  Cloud Logging API
-monitoring.googleapis.com               Cloud Monitoring API
-oslogin.googleapis.com                  Cloud OS Login API
-pubsub.googleapis.com                   Cloud Pub/Sub API
-run.googleapis.com                      Cloud Run Admin API
-servicemanagement.googleapis.com        Service Management API
-servicenetworking.googleapis.com        Service Networking API
-serviceusage.googleapis.com             Service Usage API
-sql-component.googleapis.com            Cloud SQL
-sqladmin.googleapis.com                 Cloud SQL Admin API
-storage-api.googleapis.com              Google Cloud Storage JSON API
-storage-component.googleapis.com        Cloud Storage
-storage.googleapis.com                  Cloud Storage API
-telemetry.googleapis.com                Telemetry API
-websecurityscanner.googleapis.com       Web Security Scanner API
-(enterprise-rag) 
-madha@DESKTOP-1DIP5E9 MINGW64 /c/Madhavi/krishnaik FDE/BAPPY FDE Projects/enterprise-rag-with-guardrails-gateways-evals-main
-
-$ gcloud auth application-default set-quota-project enterprise-rag-gcp-515205
-
-Credentials saved to file: [C:\Users\madha\AppData\Roaming\gcloud\application_default_credentials.json]
-
-These credentials will be used by any library that requests Application Default Credentials (ADC).
-
-Quota project "enterprise-rag-gcp-515205" was added to ADC which can be used by Google client libraries for billing and quota. Note that some services may still bill the project owning the resource.
-
-
-I verified each appears in the project’s enabled-services list. You can confirm from your terminal with:
-
-If the earlier ADC quota-project warning still appears, set its quota project separately:
-
-That may require Service Usage Consumer permission.
 
