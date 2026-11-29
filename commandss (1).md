@@ -135,16 +135,16 @@ Create a `.env` file in the root directory and paste the following:
 PROJECT_ID="enterprise-rag-gcp-515205"
 LOCATION="us-central1"
 GCP_DOC_AI_LOCATION="us"
-GCP_DOC_AI_PROCESSOR_ID="84a32765cefbb395"
+GCP_DOC_AI_PROCESSOR_ID=""
 GCP_RAW_BUCKET="dmtxpress-rag-raw"
-GCP_PROCESSED_BUCKET="dmtxpress-rag-processed"
+GCP_PROCESSED_BUCKET=""
 
-QDRANT_API_KEY="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2Nlc3MiOiJtIiwic3ViamVjdCI6ImFwaS1rZXk6ZjQxNWQ0NzktMmQ5Yy00MzJhLWE3NzUtZDYxMDcyZjgxMTU2In0.J1dtl1shJEuvfyJUf3w-J9mNvyxPOGhXQEa7qPK8fZM"
-QDRANT_CLUSTER_ENDPOINT="https://03dc70a2-3350-4564-9123-c40cf1abb317.us-east4-0.gcp.cloud.qdrant.io"
+QDRANT_API_KEY=""
+QDRANT_CLUSTER_ENDPOINT=""
 
 GROQ_API_KEY="[REDACTED_GROQ_API_KEY]"
 
-LOGFIRE_TOKEN="pylf_v1_us_cY9lmqCkJX2PXKdsJd8Lbpw5H5gMPGqSGbxs1C8qZ9XF"
+LOGFIRE_TOKEN=""
 
 LANGSMITH_TRACING=true
 LANGSMITH_ENDPOINT=https://api.smith.langchain.com
